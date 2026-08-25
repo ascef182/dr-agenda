@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "test": "vitest run",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:studio": "drizzle-kit studio",
@@ -73,6 +74,21 @@
     "tailwindcss": "^4.2.4",
     "tsx": "^4.19.4",
     "tw-animate-css": "^1.3.0",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "vite-tsconfig-paths": "^5.1.4",
+    "vitest": "^3.2.4"
+  },
+  "allowScripts": {
+    "esbuild@0.18.20": true,
+    "esbuild@0.25.5": true,
+    "esbuild@0.27.7": true,
+    "esbuild@0.28.2": true,
+    "@parcel/watcher@2.5.6": true,
+    "@sentry/cli@2.58.6": true,
+    "@swc/core@1.15.43": true,
+    "@tailwindcss/oxide@4.1.8": true,
+    "fsevents@2.3.3": true,
+    "sharp@0.34.5": true,
+    "unrs-resolver@1.7.11": true
   }
 }
