@@ -2,12 +2,14 @@
 
 Modern practice management platform for medical clinics — built to increase revenue, automate workflows, and retain patients.
 
-![Next.js](https://img.shields.io/badge/Next.js_15-black?style=flat&logo=next.js)
+![Next.js](https://img.shields.io/badge/Next.js_16-black?style=flat&logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat&logo=typescript)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
 ![Drizzle](https://img.shields.io/badge/Drizzle_ORM-type--safe-C5F74F?style=flat)
 ![Stripe](https://img.shields.io/badge/Stripe-subscriptions-635BFF?style=flat&logo=stripe&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_v4-utility--first-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+
+Live demo: **[dragenda.caza-tech.com](https://dragenda.caza-tech.com)**
 
 ---
 
@@ -15,7 +17,7 @@ Modern practice management platform for medical clinics — built to increase re
 
 DrAgenda is a multi-tenant SaaS platform built for medical clinics. Doctors and clinic managers get a unified workspace to handle scheduling, patient communication, billing, and analytics — all in one place.
 
-Built solo under a production-grade architecture: Next.js 15 App Router, Server Actions, Stripe subscriptions, Google OAuth, and a WhatsApp automation layer in the roadmap.
+Built solo under a production-grade architecture: Next.js 16 App Router, Server Actions, Stripe subscriptions, Google OAuth, and a WhatsApp automation layer in the roadmap.
 
 ## Features
 
@@ -43,7 +45,7 @@ Built solo under a production-grade architecture: Next.js 15 App Router, Server 
 
 | Category | Technology |
 |----------|-----------|
-| Framework | Next.js 15 (App Router), React, TypeScript (strict) |
+| Framework | Next.js 16 (App Router), React, TypeScript (strict) |
 | Database | PostgreSQL, Drizzle ORM |
 | Auth | Better Auth — email/password + Google OAuth |
 | Payments | Stripe — Checkout Sessions + Webhooks |
@@ -78,8 +80,8 @@ The project follows clean architecture principles:
 
 ```bash
 # 1. Clone and install
-git clone https://github.com/your-username/dragenda.git
-cd dragenda
+git clone https://github.com/ascef182/dr-agenda.git
+cd dr-agenda
 npm install
 
 # 2. Configure environment
@@ -141,7 +143,7 @@ UPSTASH_REDIS_REST_TOKEN=...
 1. Create a free PostgreSQL database on [Neon](https://neon.tech)
 2. Connect the repository on Vercel
 3. Add all environment variables in the Vercel dashboard
-4. Set up Stripe webhooks pointing to `https://your-site.vercel.app/api/stripe/webhook`
+4. Set up Stripe webhooks pointing to `https://<your-domain>/api/stripe/webhook`
 5. Update `NEXT_PUBLIC_APP_URL` to your production domain
 
 ## Roadmap
